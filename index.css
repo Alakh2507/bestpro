@@ -1,0 +1,17 @@
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(234, 63, 63);
+    animation-name:foranimations;
+    animation-duration: 2s;
+    animation-timing-function:ease-in ;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+    animation-duration: alternate;
+
+}
+
+@keyframes foranimations{
+    from{font-size: 12px;}
+    to{font-size: 40px;}
+}
